@@ -1,0 +1,21 @@
+{
+  "name": "open-requests-csv-exporter",
+  "version": "1.0.0",
+  "description": "TypeScript script that reads a paginated mock API and exports open requests to CSV",
+  "main": "dist/index.js",
+  "scripts": {
+    "export": "tsx src/index.ts",
+    "export:timestamped": "tsx src/exportTimestamped.ts",
+    "test:error": "tsx src/triggerError.ts",
+    "test": "jest",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^22.10.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
