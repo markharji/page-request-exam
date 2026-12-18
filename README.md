@@ -133,4 +133,4 @@ npm run build
 
 ## Suggestions
 
-In this project/task, I used Cursor as my AI IDE tool. After planning , I used the prompt above. For manual testing, I added a new script "npm run test:error" to deliberately trigger the non-200 status on the page 2, this will create a csv file only for the values that were successful previously, while for successful/perfect results, running "npm run export" will overwrite the existing csv. For Automated testing , which can be run using "npm run test", I used JEST , one test suite with a total of 8 Test cases. 
+In this project/task, I used Cursor as my AI IDE tool. After planning , I used the prompt.pdf. For manual testing, I added a new script "npm run test:error" to deliberately trigger a non-200 status on page 2. This action creates a CSV file containing only the previously successful values. For successful results, running "npm run export" will overwrite the existing csv. For Automated testing , which can be run using "npm run test", I used JEST , one test suite with a total of 8 Test cases. I manually checked and verified the code and tests. 
